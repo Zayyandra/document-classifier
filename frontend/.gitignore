@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Model asli (terlalu besar, kita upload manual ke HF)
+backend/model/model_klasifikasi_dokumen_kelompok10_tuned.keras
+backend/model/model_patched.keras
+
+# Misc
+*.tar.gz
+node-compile-cache/
