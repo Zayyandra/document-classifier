@@ -14,6 +14,5 @@ export const MODEL_INFO = [
   { label: "Inferensi",     value: "~150ms"        },
 ];
 
-export const API_BASE = "http://localhost:8000";
-
+export const API_BASE = "https://zayyandra-docid-classifier-api.hf.space";
 export const CONFIDENCE_THRESHOLD = 70; // Di bawah ini → "Tidak Dikenali"
